@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "agh-bili-humanism",
+  "version": "1.11.6",
   "canonicalId": "npm:dsh-bili-humanism@1.11.6",
+  "originRepo": "InariNGT-Ofiicial/dsh-bili-humanism",
   "sourceDigest": "sha256:c01d8ec2f303ba6ea717d90378bb0dd1c744cc2dec504f4abc30d6f5c65a21cd",
-  "candidateDigest": "sha256:e3c38e80ef5495a50db4415d3ff9ac23cec1ccca2d24f6ac0aef0496f01a650e"
+  "candidateDigest": "sha256:e3c38e80ef5495a50db4415d3ff9ac23cec1ccca2d24f6ac0aef0496f01a650e",
+  "updatedAt": "2026-12-24T12:07:44.395Z"
 }

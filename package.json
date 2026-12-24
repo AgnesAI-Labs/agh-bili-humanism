@@ -1,0 +1,37 @@
+{
+  "name": "agh-bili-humanism",
+  "version": "1.11.6",
+  "description": "用多彩的人类世界训练 AGH 人格：证据信笺、专用人格札记与人类授权的账号写入",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "bin": {
+    "bili-humanism": "./bin/cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "lib",
+    "bin",
+    "prompts",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
